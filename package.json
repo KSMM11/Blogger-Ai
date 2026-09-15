@@ -1,0 +1,19 @@
+{
+  "name": "blogspot-auto-poster",
+  "version": "1.0.0",
+  "description": "챗봇과 대화해서 주제를 정하고, Gemini API로 글을 생성한 뒤 Blogger(블로그스팟)에 자동 업로드하는 서비스",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "google-auth-library": "^9.14.1",
+    "node-fetch": "^2.7.0",
+    "serverless-http": "^3.2.0",
+    "@netlify/blobs": "^8.1.0"
+  }
+}
